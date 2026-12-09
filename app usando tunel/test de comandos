@@ -1,0 +1,28 @@
+  docker rm -f mi-servidor-mqtt 2>/dev/null
+  417  docker run -d --name mi-servidor-mqtt --restart always   -p 1883:1883 -p 9001:9001   -v ~/servidor-mqtt/mosquitto.conf:/mosquitto/config/mosquitto.conf  
+ eclipse-mosquitto >/dev/null
+  418  docker ps
+  419  cd servidor-mqtt/
+  420  cat << 'CONF' > ~/servidor-mqtt/mosquitto.conf
+  421  listener 1883 0.0.0.0
+  422  allow_anonymous true
+  423  listener 9001 0.0.0.0
+  424  protocol websockets
+  425  allow_anonymous true
+  426  CONF
+  427  docker logs -f mi-servidor-mqtt
+  428  cat << 'CONF' > ~/servidor-mqtt/mosquitto.conf
+  429  listener 1883 0.0.0.0
+  430  allow_anonymous true
+  431  listener 9001 0.0.0.0
+  432  protocol websockets
+  433  allow_anonymous true
+  434  CONF
+  435  docker logs -f mi-servidor-mqtt
+  436  docker logs -f mi-servidor-mqtt
+  437  docker rm -f mi-servidor-mqtt && docker run -d --name mi-servidor-mqtt --restart always   -p 1883:1883 -p 9001:9001   -v $HOME/servidor-mqtt/mosquitto.co
+nf:/mosquitto/config/mosquitto.conf   eclipse-mosquitto
+  438  docker logs -f mi-servidor-mqtt
+  439  ssh -p 443 -R0:localhost:1883 tcp@a.pinggy.io
+  440  cd servidor-mqtt/
+  441  history
