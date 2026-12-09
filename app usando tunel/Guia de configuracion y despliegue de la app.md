@@ -48,7 +48,7 @@ docker run -d --name mi-servidor-mqtt --restart always \
   -v ~/servidor-mqtt/mosquitto.conf:/mosquitto/config/mosquitto.conf \
   eclipse-mosquitto >/dev/null
 ```
-Comandos de ayuda
+#Comandos de ayuda
 docker logs mi-servidor-mqtt
 
 printf "listener 1883 0.0.0.0\nallow_anonymous true\n\nlistener 9001 0.0.0.0\nprotocol websockets\nallow_anonymous true\n" > ~/servidor-mqtt/mosquitto.conf && docker restart mi-servidor-mqtt && sleep 2 && docker logs mi-servidor-mqtt
