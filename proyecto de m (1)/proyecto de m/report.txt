@@ -1,0 +1,10 @@
+Trazado a 'C:\Users\LENOVO\Downloads\proyecto de m (1)\proyecto de m\proyecto de m-F_Cu.pdf'.
+Trazado a 'C:\Users\LENOVO\Downloads\proyecto de m (1)\proyecto de m\proyecto de m-B_Cu.pdf'.
+Trazado a 'C:\Users\LENOVO\Downloads\proyecto de m (1)\proyecto de m\proyecto de m-F_Paste.pdf'.
+Trazado a 'C:\Users\LENOVO\Downloads\proyecto de m (1)\proyecto de m\proyecto de m-B_Paste.pdf'.
+Trazado a 'C:\Users\LENOVO\Downloads\proyecto de m (1)\proyecto de m\proyecto de m-F_Silkscreen.pdf'.
+Trazado a 'C:\Users\LENOVO\Downloads\proyecto de m (1)\proyecto de m\proyecto de m-B_Silkscreen.pdf'.
+Trazado a 'C:\Users\LENOVO\Downloads\proyecto de m (1)\proyecto de m\proyecto de m-F_Mask.pdf'.
+Trazado a 'C:\Users\LENOVO\Downloads\proyecto de m (1)\proyecto de m\proyecto de m-B_Mask.pdf'.
+Trazado a 'C:\Users\LENOVO\Downloads\proyecto de m (1)\proyecto de m\proyecto de m-Edge_Cuts.pdf'.
+Info: Listo.
