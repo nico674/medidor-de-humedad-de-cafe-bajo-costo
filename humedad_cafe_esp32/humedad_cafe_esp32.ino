@@ -9,8 +9,8 @@
 // ==========================================
 // CONFIGURACIÓN WIFI Y MOSQUITTO
 // ==========================================
-const char* ssid          = "Huawei y9";          // Tu red WiFi
-const char* password      = "1909e8e266f5";       // Tu contraseña WiFi
+const char* ssid          = "InternetDelPropietario";          // Tu red WiFi
+const char* password      = "PaswordInternetDelPropietario";       // Tu contraseña WiFi
 
 
 const char* mqtt_broker = "lrcwy-34-73-225-95.run.pinggy-free.link";
