@@ -9,8 +9,8 @@
 // ==========================================
 // CONFIGURACIÓN WIFI Y MOSQUITTO
 // ==========================================
-const char* ssid          = "Huawei y9";
-const char* password      = "1909e8e266f5";
+const char* ssid          = "InternetDelPropietario";
+const char* password      = "PaswordInternetDelPropietario";
 
 const char* mqtt_broker   = "kcweb-34-26-188-108.run.pinggy-free.link";
 const int   mqtt_port     = 35439;
